@@ -1,0 +1,17 @@
+GSE326778 - TASK 2 QUALITY REPORT
+=============================================
+
+Total samples: 1152
+Total probes processed: 22283
+Unique probe IDs: 22283
+Duplicate probe IDs: 0
+Total expression cells: 25670016
+Valid numeric values: 25670016
+Missing values: 0
+Invalid values: 0
+Missing value percentage: 0.0000%
+
+OUTPUT FILES
+C:\Users\NewAdmin\Downloads\GSE326778_probe_summary.csv
+C:\Users\NewAdmin\Downloads\GSE326778_sample_summary.csv
+C:\Users\NewAdmin\Downloads\GSE326778_task2_quality_report.txt
